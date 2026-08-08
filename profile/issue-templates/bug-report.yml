@@ -1,0 +1,57 @@
+name: Bug Report
+description: Report a bug in a PayLink repository
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Repository
+      description: Which PayLink repository is affected?
+      options:
+        - paylink-contracts
+        - paylink-api
+        - paylink-web
+        - paylink-sdk
+        - paylink-docs
+        - paylink-website
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Steps to trigger the bug.
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, OS, SDK version, network (testnet/mainnet), etc.
+      placeholder: |
+        - OS: macOS 14
+        - Browser: Chrome 120
+        - Wallet: Freighter 5.x
+        - Network: testnet
+    validations:
+      required: true

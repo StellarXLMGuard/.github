@@ -1,0 +1,32 @@
+name: Documentation Improvement
+description: Request a documentation change or addition
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Repository
+      description: Which repository and documentation area?
+      options:
+        - paylink-docs
+        - paylink-contracts
+        - paylink-api
+        - paylink-web
+        - paylink-sdk
+        - paylink-website
+        - README / org-level
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs improving?
+      description: What is missing, unclear, or incorrect?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Change
+      description: How would you improve it?
